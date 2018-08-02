@@ -21,17 +21,6 @@ Welcome to the davedkg-rails-template wiki!
 - document ping url usage
 - dcument doc/material admin
 
-## Configure
-config/initializers/constants.rb
-config/mongoid.yml
-config/applcation.yml
-http://livereload.com/extensions/#installing-sections
-
-## Development
-
-bundle and yarn
-mongoid
-resque
 
 ## Heroku
 
