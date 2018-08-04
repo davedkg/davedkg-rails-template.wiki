@@ -20,12 +20,3 @@ Welcome to the davedkg-rails-template wiki!
 
 - document ping url usage
 - dcument doc/material admin
-
-
-## Heroku
-
-heroku labs:enable runtime-dyno-metadata
-redis
-mlab
-
-heroku buildpacks:add --index 1 heroku/nodejs
